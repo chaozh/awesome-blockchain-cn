@@ -230,6 +230,7 @@
 - [MakerDao](https://makerdao.com/) MakerDao 做市Dai代币 [源码](https://github.com/makerdao)
 - [Wrapped BTC](https://wbtc.network) BTC锚定资产 [源码](https://github.com/WrappedBTC/bitcoin-token-smart-contracts)
 - [USDT](https://tether.to/) USDT稳定币
+- [x402](https://x402.org/) 基于HTTP 402状态码的区块链支付协议，支持Base、Arbitrum等EVM链上的USDC即时结算 [源码](https://github.com/coinbase/x402) [资源汇总](https://github.com/xpaysh/awesome-x402)
 
 ### Game 游戏
 
