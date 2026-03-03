@@ -120,6 +120,7 @@
 - [CITA](https://github.com/cryptape/cita) cita联盟链的底层源码
 - [Nervos](https://github.com/nervosnetwork/ckb) 公链 Nervos CKB 的底层源码
 - [比特币0.1](https://github.com/fkysly/bitcoin0.1.0) 最原始的比特币代码
+- [SuperScalar](https://github.com/8144225309/SuperScalar) SuperScalar — 比特币闪电网络通道工厂实现，将N个用户载入单个共享UTXO，使用Decker-Wattenhofer失效树、超时签名树和Poon-Dryja通道。无需软分叉。C语言实现，400+测试，MuSig2，Taproot，瞭望塔支持。
 - [Quorum](https://github.com/jpmorganchase/quorum) 来自JP Morgan基于Go-Ethereum数据隐私加强的以太坊实现
 - [FISCO-BCOS](https://github.com/FISCO-BCOS/FISCO-BCOS) 来自金链盟的聚焦金融行业的区块链底层平台
 - [Presto-Ethereum](https://github.com/xiaoyao1991/presto-ethereum) 以太坊增加Presto的SQL访问能力
