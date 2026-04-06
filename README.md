@@ -9,6 +9,7 @@
 项目名称：XXXXX
 相关介绍: XXXXXX
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for automated blockchain monitoring, multi-agent trading orchestration, and decentralized system management. MIT licensed.
 ## CONTENTS
 
 - [INTRO 介绍](#intro-%E4%BB%8B%E7%BB%8D)
