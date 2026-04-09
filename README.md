@@ -9,6 +9,7 @@
 项目名称：XXXXX
 相关介绍: XXXXXX
 
+- [Gitstar](https://gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=chaozh_awesome-blockchain-cn) - Follow GitHub developers, see their activity feed, and discover trending repos in your stack.
 ## CONTENTS
 
 - [INTRO 介绍](#intro-%E4%BB%8B%E7%BB%8D)
