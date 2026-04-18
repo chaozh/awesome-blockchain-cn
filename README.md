@@ -118,6 +118,7 @@
 - [BYTOM](https://github.com/Bytom/bytom) 比原链源码
 - [NEO](https://github.com/neo-project/neo) NEO链源码
 - [CITA](https://github.com/cryptape/cita) cita联盟链的底层源码
+- [RustChain](https://rustchain.org/) AI Agent DeFi 区块链，Rust 智能合约，Proof of Antiquity挖矿
 - [Nervos](https://github.com/nervosnetwork/ckb) 公链 Nervos CKB 的底层源码
 - [比特币0.1](https://github.com/fkysly/bitcoin0.1.0) 最原始的比特币代码
 - [Quorum](https://github.com/jpmorganchase/quorum) 来自JP Morgan基于Go-Ethereum数据隐私加强的以太坊实现
