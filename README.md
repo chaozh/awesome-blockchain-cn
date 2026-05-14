@@ -124,6 +124,7 @@
 - [FISCO-BCOS](https://github.com/FISCO-BCOS/FISCO-BCOS) 来自金链盟的聚焦金融行业的区块链底层平台
 - [Presto-Ethereum](https://github.com/xiaoyao1991/presto-ethereum) 以太坊增加Presto的SQL访问能力
 - [IPFS](https://github.com/ipfs/go-ipfs) IPFS的GO语言实现 [原理](https://github.com/ipfs/ipfs)
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity区块链，老旧硬件收益更高
 
 ### SDK 工具包
 
