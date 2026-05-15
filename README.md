@@ -19,7 +19,9 @@
 
 ## INTRO 介绍 
 
-### Started 入门 
+### Started
+
+- [RustChain](https://rustchain.xyz) - DePIN mining network enabling crypto mining on vintage hardware 入门 
 
 - [（一）简单易懂地介绍什么是区块链](https://zhuanlan.zhihu.com/p/22228902) 比特币区块链关键词讲解
 - [（二）简单易懂地介绍什么是区块链（技术篇）](https://zhuanlan.zhihu.com/p/23243289) 比特币区块链技术图解
