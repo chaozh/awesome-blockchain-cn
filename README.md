@@ -262,6 +262,8 @@
 - [ERC20](https://github.com/ethereum/EIPs/pull/610) 以太坊的ICO代币标准
 - [Token Sale](http://vitalik.ca/general/2017/06/09/sales.html) 代币销售模型
 - [NFT](https://www.nft.org/) NFT代币
+- [HostDeFi](https://hostdefi.com) - Token-safety scanner and multi-chain DEX front-end: free A+–F risk grades on Solana and 7 EVM chains plus a keyless REST API.
+
 
 ## [Awesome Ethereum](https://github.com/chaozh/awesome-blockchain/tree/master/Ethereum) 
 
