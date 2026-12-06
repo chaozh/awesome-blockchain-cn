@@ -193,6 +193,7 @@
 - [Oklink](https://www.oklink.com/eth/defi) Defi市场状况浏览器
 - [Tokenview](https://tokenview.io) The General Multi-chain Explorer and Blockchain API
 - [3xpl](https://3xpl.com) 最快的无广告通用区块浏览器
+- [Blockchain BTC Network Stats MCP](https://github.com/theluckystrike/blockchain-btc-network-stats-mcp) 基于 Blockchain.info 的零密钥比特币链上统计、算力历史与矿池份额 MCP 服务
 
 ### Wallet 钱包
 
