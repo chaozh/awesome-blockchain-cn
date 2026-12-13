@@ -223,6 +223,7 @@
 
 ### Defi 去中心化金融
 
+- [Holosol](https://holosol.xyz) 基于 x402 v2 的多链按次付费 RPC / WebSockets / Yellowstone gRPC 与 MCP 网关（覆盖 Solana 与 13 条 EVM 链，免 API Key）[源码](https://github.com/staccDOTsol/holosol-iaas)
 - [Uniswap](https://uniswap.org/) Uniswap [源码](https://github.com/Uniswap)
 - [Synthetix](https://www.synthetix.io/) Synthetix 衍生品[源码](https://github.com/synthetixio)
 - [Aave](https://aave.com/) Aave 借贷机制 [源码](https://github.com/aave)
